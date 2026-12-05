@@ -2,7 +2,6 @@
 
 
 ## 🌟 Key Features  
-
 - 🔐 **Authentication** (Google Sign-In, Email, Password)  
 - 🏢 **Create & Manage Multiple Workspaces**  
 - 📊 **Projects & Epics Management**  
